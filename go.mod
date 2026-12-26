@@ -10,8 +10,8 @@ require (
 	github.com/goliatone/go-i18n v0.5.0
 	github.com/goliatone/go-masker v0.2.0
 	github.com/goliatone/go-options v0.7.2
-	github.com/goliatone/go-persistence-bun v0.17.1
-	github.com/goliatone/go-repository-bun v0.16.2
+	github.com/goliatone/go-persistence-bun v0.18.0
+	github.com/goliatone/go-repository-bun v0.18.1
 	github.com/goliatone/go-template v0.3.1
 	github.com/goliatone/go-urlkit v0.7.0
 	github.com/goliatone/go-users v0.27.6

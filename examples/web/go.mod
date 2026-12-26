@@ -53,8 +53,8 @@ require (
 	github.com/goliatone/go-errors v0.12.0 // indirect
 	github.com/goliatone/go-masker v0.2.0 // indirect
 	github.com/goliatone/go-options v0.7.2 // indirect
-	github.com/goliatone/go-persistence-bun v0.17.1 // indirect
-	github.com/goliatone/go-repository-bun v0.16.2 // indirect
+	github.com/goliatone/go-persistence-bun v0.18.0 // indirect
+	github.com/goliatone/go-repository-bun v0.18.1 // indirect
 	github.com/goliatone/go-slug v0.1.0 // indirect
 	github.com/goliatone/go-template v0.3.1 // indirect
 	github.com/goliatone/hashid v0.2.3 // indirect
