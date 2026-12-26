@@ -1,5 +1,19 @@
 # Changelog
 
+# [0.17.0](https://github.com/goliatone/go-notifications/compare/v0.16.4...v0.17.0) - (2026-12-26)
+
+## <!-- 3 -->📚 Documentation
+
+- Update changelog for v0.16.4 ([23f2066](https://github.com/goliatone/go-notifications/commit/23f2066498e3aaf133c8958c9171ce8afe02528e))  - (goliatone)
+
+## <!-- 7 -->⚙️ Miscellaneous Tasks
+
+- Align Bun dependencies and publish release refs atomically ([1f82a80](https://github.com/goliatone/go-notifications/commit/1f82a80599a4204a42e097b8479d8b3a78c5b204))  - (goliatone)
+- Update tests ([9f2de10](https://github.com/goliatone/go-notifications/commit/9f2de10b645ceff78ba8c29b02ae4d4837c3a238))  - (goliatone)
+- Update docs ([2b24b7a](https://github.com/goliatone/go-notifications/commit/2b24b7a56e04981b44706256c19d8c18372c7e8d))  - (goliatone)
+- Update deps ([879ffe1](https://github.com/goliatone/go-notifications/commit/879ffe1d3181052f2abeb9f7ff5be363e3346831))  - (goliatone)
+- Update examples ([ca133ad](https://github.com/goliatone/go-notifications/commit/ca133adeca98f4e447e3f6f45197250f7313d467))  - (goliatone)
+
 # [0.16.4](https://github.com/goliatone/go-notifications/compare/v0.16.3...v0.16.4) - (2026-10-29)
 
 ## <!-- 1 -->🐛 Bug Fixes
